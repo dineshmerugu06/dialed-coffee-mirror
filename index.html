@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dialed Performance Cold Brew Coffee | Functional Caffeine</title>
+<meta name="description" content="Dialed — performance cold brew. Single-origin Colombian cold brew infused with adaptogens and nootropics. 250mg Citicoline, 200mg caffeine.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F5A623'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' font-family='Georgia' fill='%23241811'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 1. Loader -->
+<div id="loader" role="status" aria-label="Loading">
+  <div class="load-top"><span>Dialed</span><span>Performance Cold Brew</span></div>
+  <div class="load-mid">
+    <div class="label">Dialing in</div>
+    <div class="load-pct"><span id="loadPct">0</span>%</div>
+  </div>
+  <div class="load-bot"><span>Real Coffee Drink</span><span>Performance Cold Brew</span><span class="mark">Dialed</span></div>
+</div>
+
+<!-- 2. Header -->
+<header class="site" id="siteHeader">
+  <nav class="nav-left" aria-label="Primary">
+    <a href="#products">Shop</a>
+    <a href="#products">For Teams</a>
+  </nav>
+  <a class="wordmark" href="#top" aria-label="Dialed home">Dialed</a>
+  <div class="nav-right">
+    <a href="#faq">Account</a>
+    <button class="cart-btn" id="cartBtn" type="button">Cart (<span id="cartCount">0</span>)</button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 3. Hero -->
+<section class="hero" id="hero">
+  <div class="paper p1" aria-hidden="true"></div>
+  <div class="paper p2" aria-hidden="true"></div>
+  <div class="paper p3" aria-hidden="true"></div>
+  <div class="paper p4" aria-hidden="true"></div>
+  <h1 class="display rv-hero"><span class="row">Get Dialed.</span><span class="row">Stay Dialed.</span></h1>
+  <div class="hero-can" id="heroCan" aria-hidden="true">
+    <div class="can can--red">
+      <div class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span><span class="cline"></span><span class="csub">Original Black</span><span class="cdesc">Performance Cold Brew<br>Single Origin Colombian</span></div>
+    </div>
+  </div>
+  <p class="hero-sub">Single-origin Colombian premium cold brew, infused with adaptogens and nootropics to help you take on the day. 250mg Citicoline. 200mg natural caffeine. Zero sugar, zero bitterness.</p>
+  <div class="hero-tags"><span>Real Coffee Drink</span><span>Performance</span><span>Cold Brew</span><span>Single Origin Colombian</span></div>
+  <div class="scroll-cue">Scroll down ↓</div>
+</section>
+
+<!-- 4. Pinned flavour panel -->
+<section class="flavour-pin" id="flavours" aria-label="Flavours">
+  <div class="flavour-sticky" id="flavourSticky" data-flavour="black">
+    <div class="flavour-inner">
+      <p class="eyebrow f-eyebrow">Real Coffee Drink &nbsp;·&nbsp; Performance Cold Brew</p>
+      <h2 class="display" id="flavourName">Original Black</h2>
+      <div class="f-caps">
+        <span>Single Origin Colombian</span>
+        <span>Infused with Rhodiola Rosea &amp; Ashwaganda</span>
+        <span>With Citicoline — Known to aid brain function</span>
+      </div>
+      <div class="flavour-can" aria-hidden="true">
+        <div class="can" id="flavourCan">
+          <div class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span><span class="cline"></span><span class="csub" id="flavourCanSub">Original Black</span><span class="cdesc">Performance Cold Brew<br>Single Origin Colombian</span></div>
+        </div>
+      </div>
+      <div class="flavour-props" id="flavourProps" aria-hidden="true"></div>
+      <div class="flavour-thumbs" role="tablist" aria-label="Choose a flavour">
+        <button type="button" class="active" data-flavour="black" role="tab" aria-selected="true">
+          <span class="can can--mini can--red"><span class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span></span></span>
+          <span class="t-label">Original Black</span>
+        </button>
+        <button type="button" data-flavour="vanilla" role="tab" aria-selected="false">
+          <span class="can can--mini can--blue"><span class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span></span></span>
+          <span class="t-label">Toasted Vanilla</span>
+        </button>
+        <button type="button" data-flavour="mocha" role="tab" aria-selected="false">
+          <span class="can can--mini can--maroon"><span class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span></span></span>
+          <span class="t-label">Smooth Mocha</span>
+        </button>
+      </div>
+      <p class="flavour-note">12 pack · $45.99</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Products -->
+<section class="products" id="products">
+  <div class="prod-head rv-up">
+    <div>
+      <p class="eyebrow">3 Products</p>
+      <h2>Premium cold brew delivered monthly. Your office, fully Dialed</h2>
+    </div>
+    <div class="prod-nav">
+      <button type="button" id="prodPrev" disabled>← Prev</button>
+      <span class="prod-progress" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
+      <button type="button" id="prodNext">Next →</button>
+    </div>
+  </div>
+  <div class="prod-track-wrap">
+    <div class="prod-track" id="prodTrack">
+      <article class="prod-card" data-flavour="black">
+        <div class="pc-visual red"><div class="can can--red"><div class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span><span class="cline"></span><span class="csub">Original Black</span><span class="cdesc">Performance Cold Brew</span></div></div></div>
+        <div class="pc-row"><div><div class="pc-name">Original Black</div><div class="pc-size">335ml · 12 pack</div></div><div class="pc-price">$45.99</div></div>
+        <button class="pc-buy" type="button" data-buy="Original Black">Add to cart — $45.99</button>
+      </article>
+      <article class="prod-card" data-flavour="vanilla">
+        <div class="pc-visual blue"><div class="can can--blue"><div class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span><span class="cline"></span><span class="csub">Toasted Vanilla</span><span class="cdesc">Performance Cold Brew</span></div></div></div>
+        <div class="pc-row"><div><div class="pc-name">Toasted Vanilla</div><div class="pc-size">335ml · 12 pack</div></div><div class="pc-price">$45.99</div></div>
+        <button class="pc-buy" type="button" data-buy="Toasted Vanilla">Add to cart — $45.99</button>
+      </article>
+      <article class="prod-card" data-flavour="mocha">
+        <div class="pc-visual maroon"><div class="can can--maroon"><div class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span><span class="cline"></span><span class="csub">Smooth Mocha</span><span class="cdesc">Performance Cold Brew</span></div></div></div>
+        <div class="pc-row"><div><div class="pc-name">Smooth Mocha</div><div class="pc-size">335ml · 12 pack</div></div><div class="pc-price">$45.99</div></div>
+        <button class="pc-buy" type="button" data-buy="Smooth Mocha">Add to cart — $45.99</button>
+      </article>
+      <article class="prod-card" data-flavour="variety">
+        <span class="badge">Best Seller</span>
+        <div class="pc-visual mix">
+          <div class="can can--small can--red" style="transform:translateY(24px) rotate(-4deg)"><div class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span></div></div>
+          <div class="can can--small can--blue" style="transform:translateY(10px)"><div class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span></div></div>
+          <div class="can can--small can--maroon" style="transform:translateY(24px) rotate(4deg)"><div class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span></div></div>
+        </div>
+        <div class="pc-row"><div><div class="pc-name">Variety Pack</div><div class="pc-size">335ml · 12 pack · 4 of each flavour</div></div><div class="pc-price">$47.99</div></div>
+        <button class="pc-buy" type="button" data-buy="Variety Pack">Add to cart — $47.99</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Ingredients -->
+<section class="ingredients" id="ingredients">
+  <div class="rv-left">
+    <h2>Functional Ingredients.<br><span class="serif-i">Real Performance.</span></h2>
+    <div class="pour" role="img" aria-label="Rich Mocha Dialed coffee being poured from a can into a glass with ice cubes"><span class="pour-cap">Rich Mocha · poured over ice</span></div>
+  </div>
+  <ul class="ing-list rv-right">
+    <li><h3>Cold brew</h3><p>100% Single Origin Colombian Coffee Beans</p></li>
+    <li><h3>Natural caffeine</h3><p>Smooth, steady caffeine straight from the coffee bean.</p></li>
+    <li><h3>Citicoline</h3><p>A naturally occurring nutrient that plays a crucial role in a variety of brain functions including focus, attention, and memory.</p></li>
+    <li><h3>Adaptogens</h3><p>Ashwagandha + Rhodiola known to support stress resilience, cognitive function and a balanced mood.</p></li>
+  </ul>
+</section>
+
+<!-- 7. Good F*cking Coffee -->
+<section class="good">
+  <h2 class="display rv-up"><span class="row">Good</span><span class="row">F*cking</span><span class="row">Coffee</span></h2>
+</section>
+
+<!-- 8. Testimonials -->
+<section class="testimonials" id="testimonials">
+  <div class="testi-bg b1 on" data-bg="0"></div>
+  <div class="testi-bg b2" data-bg="1"></div>
+  <div class="testi-bg b3" data-bg="2"></div>
+  <div class="testi-inner">
+    <p class="t-label">They can confirm.</p>
+    <h2>They can confirm.</h2>
+    <blockquote class="testi-quote" id="testiQuote">“Dialed has almost become a meme at work. Nothing important gets done unless we’ve all gotten DIALED first!”</blockquote>
+    <div class="testi-who">
+      <span class="avatar" id="testiAvatar">JW</span>
+      <div><div class="who-name" id="testiName">01 · Jordan W.</div><div class="who-role" id="testiRole">Founder, New York</div></div>
+    </div>
+    <div class="testi-thumbs" role="tablist" aria-label="Testimonials">
+      <button type="button" class="active" data-testi="0" role="tab" aria-selected="true"><span class="t-av">JW</span><span class="t-num">01</span></button>
+      <button type="button" data-testi="1" role="tab" aria-selected="false"><span class="t-av">PC</span><span class="t-num">02</span></button>
+      <button type="button" data-testi="2" role="tab" aria-selected="false"><span class="t-av">LD</span><span class="t-num">03</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section class="faq" id="faq">
+  <div class="faq-side rv-left">
+    <p class="eyebrow">Some Answers</p>
+    <h2>Some answers.</h2>
+    <p>Still stuck? <a href="mailto:hello@dialedcoffee.com">Get in touch</a> — the Dialed team replies by email at hello@dialedcoffee.com.</p>
+  </div>
+  <ul class="faq-list rv-right" id="faqList">
+    <li class="open">
+      <button class="faq-q" type="button" aria-expanded="true">What is Dialed?<span class="pm">−</span></button>
+      <div class="faq-a"><p>Dialed is a single-origin colombian premium cold brew coffee infused with adaptogens and nootropics to help you take on the day. Our coffee beans are a Colombian Light Roast.</p></div>
+    </li>
+    <li>
+      <button class="faq-q" type="button" aria-expanded="false">How much caffeine is in Dialed?<span class="pm">+</span></button>
+      <div class="faq-a"><p>There is about 200mg of caffeine in each can. Because coffee is a naturally grown ingredient the amount of caffeine can vary slightly. We do our best to keep it right around 200mg.</p></div>
+    </li>
+    <li>
+      <button class="faq-q" type="button" aria-expanded="false">How much of each nutrient is in a Dialed can?<span class="pm">+</span></button>
+      <div class="faq-a"><p>Aside from Citicoline, we do not disclose exact quantities of the other brain nutrients in our can because the FDA has not issued recommended daily values for them and there is slight variability of amounts from can-to-can. Dialed cans contain 250mg of Citicoline</p></div>
+    </li>
+    <li>
+      <button class="faq-q" type="button" aria-expanded="false">What is Citicoline and what does it do?<span class="pm">+</span></button>
+      <div class="faq-a"><p>Citicoline is a clinically studied nutrient that supports the production of phosphatidylcholine, a key building block of brain cell membranes.</p></div>
+    </li>
+    <li>
+      <button class="faq-q" type="button" aria-expanded="false">What are Ashwaganda and Rhodiola Rosea?<span class="pm">+</span></button>
+      <div class="faq-a"><p>Ashwaganda is an herb extract known to support stress response, sleep, and a balanced mood.</p><p>Rhodiola Rosea is a plant extract known to support brain function, stamina &amp; stress response.</p></div>
+    </li>
+    <li>
+      <button class="faq-q" type="button" aria-expanded="false">How does the subscription work?<span class="pm">+</span></button>
+      <div class="faq-a"><p>Subscribe at DialedCoffee.com and save 15% on every order plus get free shipping. You can choose your delivery frequency (every 30, 60, or 90 days), swap flavors, skip a shipment, or cancel anytime — no fees, no hoops. Manage everything directly through your account dashboard at Dialedcoffee.com/account. This is the best option for keeping your office stocked.</p></div>
+    </li>
+    <li>
+      <button class="faq-q" type="button" aria-expanded="false">Can I purchase a large quantity for a conference or other event?<span class="pm">+</span></button>
+      <div class="faq-a"><p>Yes — for bulk and conference orders, contact the Dialed team at <a href="mailto:hi@dialedcoffee.com">hi@dialedcoffee.com</a>.</p></div>
+    </li>
+    <li>
+      <button class="faq-q" type="button" aria-expanded="false">How do I contact Dialed customer service?<span class="pm">+</span></button>
+      <div class="faq-a"><p>You can reach the Dialed team via the contact form at DialedCoffee.com or by emailing <a href="mailto:hello@dialedcoffee.com">hello@dialedcoffee.com</a>. For subscription-specific questions — editing, skipping, or canceling — you can manage everything directly in your account dashboard at DialedCoffee.com</p></div>
+    </li>
+  </ul>
+</section>
+
+<!-- S.A.D.N.E.S.S. -->
+<section class="sadness" id="sadness">
+  <h2 class="display rv-up">S.A.D.N.E.S.S.</h2>
+  <div class="sad-lines"><span>Sales Are Dope</span><span>Never Ever</span><span>Stop Selling</span></div>
+  <p class="sad-offer">You’ve unlocked 5% off your next order.</p>
+  <p class="sad-note">Use code <code>SADNESS</code> before your next caffeine crash</p>
+</section>
+
+<!-- 10. Subscribe -->
+<section class="subscribe" id="subscribe">
+  <p class="eyebrow">Subscribe and save</p>
+  <h2>Subscribe and save</h2>
+  <p>New flavors, limited releases and restocks. Save 15% on every order plus free shipping.</p>
+  <form id="subscribeForm" novalidate>
+    <input type="email" name="email" placeholder="Your email address" aria-label="Your email address" required>
+    <button type="submit">Submit</button>
+  </form>
+  <p class="form-msg" id="subscribeMsg" role="status"></p>
+</section>
+
+</main>
+
+<!-- 11. Footer -->
+<footer class="site">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <svg class="compass" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#F5A623" stroke-width="3"/><path d="M32 4 L38 32 L32 60 L26 32 Z" fill="#F5A623"/><path d="M4 32 L32 26 L60 32 L32 38 Z" fill="#F5A623"/></svg>
+      <p>Real Coffee Drink. Performance Cold Brew. Single-origin Colombian cold brew, dialed in for the workday.</p>
+    </div>
+    <div class="foot-col"><h4>Shop</h4><ul><li><a href="#products">All products</a></li><li><a href="#products">Bundles</a></li><li><a href="#products">Variety Pack</a></li></ul></div>
+    <div class="foot-col"><h4>Company</h4><ul><li><a href="#faq">Delivery &amp; Returns</a></li><li><a href="#faq">FAQ</a></li><li><a href="mailto:hello@dialedcoffee.com">Support</a></li></ul></div>
+    <div class="foot-col"><h4>Stay in touch</h4><ul><li><a href="#top">Instagram ↗</a></li><li><a href="#top">TikTok ↗</a></li><li><a href="#top">Facebook ↗</a></li><li><a href="#top">Linkedin ↗</a></li></ul></div>
+  </div>
+  <div class="foot-giant" aria-hidden="true">Dialed</div>
+  <div class="foot-beans" aria-hidden="true">
+    <span class="bean" style="left:18%;top:20px;transform:rotate(-18deg)"></span>
+    <span class="bean" style="left:44%;top:44px;transform:rotate(12deg) scale(.85)"></span>
+    <span class="bean" style="left:68%;top:14px;transform:rotate(28deg) scale(1.1)"></span>
+    <span class="bean" style="left:84%;top:52px;transform:rotate(-8deg) scale(.8)"></span>
+  </div>
+  <div class="foot-bar"><span>© 2026 Dialed. All rights reserved.</span><span>Site by OFF+BRAND.</span></div>
+</footer>
+
+<!-- Sticky mini card + email capture -->
+<aside class="mini-stack" id="miniStack" aria-label="Quick buy">
+  <div class="mini-card">
+    <span class="mc-can"><span class="can can--mini can--red" id="miniCan"><span class="can-face"><span class="sun">✳</span><span class="cname">Dialed</span></span></span></span>
+    <div class="mc-info"><div class="mc-name" id="miniName">Variety Pack</div><div class="mc-meta">12 pack · <span id="miniPrice">$47.99</span></div></div>
+    <button class="buy-btn" type="button" data-buy="Variety Pack">Buy Now</button>
+  </div>
+  <div class="email-card">
+    <button class="close-x" type="button" id="emailClose" aria-label="Close">×</button>
+    <h3>Join Dialed and enjoy 10% off your first order</h3>
+    <form id="emailForm" novalidate>
+      <input type="email" name="email" placeholder="Your email address" aria-label="Your email address" required>
+      <button type="submit">Submit</button>
+    </form>
+    <p class="form-msg" id="emailMsg" role="status"></p>
+  </div>
+</aside>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
