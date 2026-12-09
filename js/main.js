@@ -237,14 +237,29 @@
     emailClose.closest(".email-card").style.display = "none";
   });
 
-  /* ---------- Mini stack hides from testimonials onward ---------- */
+  /* ---------- Header: solid background once scrolled (transparent only at top) ---------- */
+  var headerEl = $("#siteHeader");
+  function syncHeader() {
+    if (headerEl) headerEl.classList.toggle("scrolled", window.scrollY > 60);
+  }
+  window.addEventListener("scroll", syncHeader, { passive: true });
+  syncHeader();
+
+  /* ---------- Mini stack hides over products and from testimonials onward ----------
+     BUG FIX: the old callback checked only the entries that just changed, so when one
+     observed section exited while another was still in view the widget wrongly
+     reappeared (over the footer / a product card). Track every observed section's
+     state and hide while ANY of them intersects. */
   var miniStack = $("#miniStack");
   if ("IntersectionObserver" in window) {
+    var miniHide = new Set();
     var hideObs = new IntersectionObserver(function (entries) {
-      var any = entries.some(function (en) { return en.isIntersecting; });
-      miniStack.classList.toggle("hidden", any);
+      entries.forEach(function (en) {
+        if (en.isIntersecting) miniHide.add(en.target); else miniHide.delete(en.target);
+      });
+      miniStack.classList.toggle("hidden", miniHide.size > 0);
     }, { threshold: 0.05 });
-    ["#testimonials", "#faq", "#sadness", "#subscribe", "footer.site"].forEach(function (sel) {
+    ["#products", "#testimonials", "#faq", "#sadness", "#subscribe", "footer.site"].forEach(function (sel) {
       var el = $(sel); if (el) hideObs.observe(el);
     });
   }

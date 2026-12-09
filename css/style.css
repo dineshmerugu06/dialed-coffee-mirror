@@ -47,8 +47,12 @@ input{font:inherit}
 #loader .load-bot .mark{font-family:var(--serif);font-weight:600;text-transform:none;letter-spacing:0;font-size:26px}
 
 /* ---------- Header ---------- */
-header.site{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:18px var(--gut);color:var(--ink);transition:color .4s}
+header.site{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:18px var(--gut);color:var(--ink);transition:color .4s,background-color .4s,box-shadow .4s}
 header.site.on-dark{color:#fff}
+/* Solid once scrolled (transparent only at the very top) so page text can't show
+   through under the wordmark. Dark solid over dark sections so inverted white text stays readable. */
+header.site.scrolled{background:var(--cream);box-shadow:0 1px 0 rgba(36,24,17,.08)}
+header.site.scrolled.on-dark{background:#241811}
 header.site .nav-left,header.site .nav-right{display:flex;gap:26px;align-items:center;font-family:var(--sans);font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:13px}
 header.site .nav-left a:hover,header.site .nav-right a:hover,header.site .nav-right button:hover{opacity:.6}
 header.site .wordmark{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1;position:absolute;left:50%;transform:translateX(-50%)}
